@@ -1,0 +1,1 @@
+Ultimately, this is all about **[mindset and how you perceive the goals](https://michaelhinkle.com/how-do-you-achieve-the-goal-you-didnt-set/)** that are set for you. But every action you take starts in your mind. If you can shift your mindset around the goal set for you, then you can shift your actions for achieving it.
