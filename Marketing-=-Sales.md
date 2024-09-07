@@ -1,0 +1,1 @@
+By the same argument if you are a Salesperson and you are not making investments in your own education, I must ask why you chose to end your career before you started it. _**[Sales is a tough business](https://michaelhinkle.com/marketing-sales/)**_ and if you do not invest in yourself why should I buy the product or service you are trying to convince me to buy.
