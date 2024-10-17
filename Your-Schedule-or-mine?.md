@@ -1,0 +1,3 @@
+So, in sales we are always setting up appointments with our clients as well as potential clients.   But when we get to setting the appointment, whose schedule do we respect more the clients or your own?  I can tell you with great certainty that most Sales Professionals consider their own [_**schedule first**_](https://michaelhinkle.com/your-schedule-or-mine/). 
+
+![](https://michaelhinkle.com/wp-content/uploads/red-point-calendar--400x284.png)
