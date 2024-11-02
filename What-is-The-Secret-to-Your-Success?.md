@@ -1,0 +1,3 @@
+So, what is the real [**secret to our success in Sales**](https://michaelhinkle.com/what-is-the-secret-to-your-success/)? I believe that there are many things that make day to day success possible for any good salesperson. But the most important one in any successful salesperson’s life is always the fellow human beings that work beside you. 
+
+![](https://michaelhinkle.com/wp-content/uploads/Secrets--400x284.png)
